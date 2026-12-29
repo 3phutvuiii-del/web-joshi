@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lý Quốc Trọng (Joshi) — Personal Portfolio | joshi.my</title>
+  <meta name="description" content="Trang cá nhân và hồ sơ năng lực của Lý Quốc Trọng (Joshi) — Phát triển phần mềm, quản trị hệ thống và xây dựng sản phẩm số." />
+  <meta property="og:title" content="Lý Quốc Trọng (Joshi) — joshi.my" />
+  <meta property="og:description" content="Phát triển phần mềm, quản trị hệ thống và xây dựng sản phẩm số." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://joshi.my" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ joshi.my">
+        <span class="brand-mark">J</span>
+        <span class="brand-text">joshi<span class="brand-dot">.my</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Điều hướng chính">
+        <a href="#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="#projects" data-i18n="nav.projects">Dự án</a>
+        <a href="#skills" data-i18n="nav.skills">Kỹ năng</a>
+        <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Đổi ngôn ngữ">
+          EN
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary" data-i18n="nav.cta">Kết nối</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.status">Sẵn sàng hợp tác &amp; kết nối • joshi.my</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.greeting">Xin chào, tôi là</span><br />
+            <span class="highlight">Lý Quốc Trọng</span> <span class="alias">(Joshi)</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Tôi thiết kế và xây dựng các sản phẩm số, ứng dụng web hiện đại và trải nghiệm tối giản, chú trọng vào hiệu năng, thẩm mỹ và tính thực tiễn.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.btnProjects">Xem dự án tiêu biểu</a>
+            <button type="button" class="btn btn-secondary" id="copyEmailHero">
+              <span data-i18n="hero.btnEmail">Sao chép Email: hello@joshi.my</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap">
+          <div class="profile-card">
+            <div class="profile-card-top">
+              <div class="avatar-monogram" aria-hidden="true">JT</div>
+              <div class="profile-meta">
+                <h2>Lý Quốc Trọng</h2>
+                <p>@joshi • Việt Nam</p>
+              </div>
+            </div>
+            <div class="profile-divider"></div>
+            <dl class="profile-specs">
+              <div>
+                <dt data-i18n="card.roleLabel">Lĩnh vực</dt>
+                <dd data-i18n="card.roleVal">Digital &amp; Web Design</dd>
+              </div>
+              <div>
+                <dt data-i18n="card.focusLabel">Trọng tâm</dt>
+                <dd data-i18n="card.focusVal">UI/UX, Web &amp; Automation</dd>
+              </div>
+              <div>
+                <dt data-i18n="card.domainLabel">Tên miền</dt>
+                <dd>joshi.my</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="about.kicker">01 / Giới thiệu</span>
+          <h2 class="section-title" data-i18n="about.title">Tối giản trong thiết kế, chỉn chu trong vận hành</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="about.p1">
+              Tôi yêu thích sự gọn gàng và hiệu quả trong từng sản phẩm: từ việc thiết kế giao diện web sạch sẽ, dễ dùng cho đến xây dựng các công cụ hỗ trợ công việc hằng ngày.
+            </p>
+            <p data-i18n="about.p2">
+              Mỗi dự án cá nhân đều được chăm chút từ bố cục, trải nghiệm người dùng cho đến tốc độ tải và khả năng mở rộng lâu dài.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-num">01</div>
+              <h3 data-i18n="about.c1Title">Thiết kế &amp; Giao diện</h3>
+              <p data-i18n="about.c1Desc">Ưu tiên sự tối giản, rõ ràng, hiển thị sắc nét trên cả máy tính lẫn điện thoại.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-num">02</div>
+              <h3 data-i18n="about.c2Title">Phát triển Web</h3>
+              <p data-i18n="about.c2Desc">Xây dựng website tốc độ cao, chuẩn SEO và tối ưu trải nghiệm người dùng.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-num">03</div>
+              <h3 data-i18n="about.c3Title">Vận hành &amp; Thương hiệu</h3>
+              <p data-i18n="about.c3Desc">Quản lý tên miền riêng, email chuyên nghiệp và hạ tầng triển khai ổn định.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="projects.kicker">02 / Dự án tiêu biểu</span>
+          <h2 class="section-title" data-i18n="projects.title">Những sản phẩm đã xây dựng</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag" data-i18n="projects.p1Tag">Web • Identity</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 data-i18n="projects.p1Title">joshi.my Personal Hub</h3>
+            <p data-i18n="projects.p1Desc">
+              Trang web cá nhân tối giản trên nền tảng tĩnh tốc độ cao, tích hợp song ngữ Việt/Anh và hệ thống định danh tên miền riêng.
+            </p>
+            <ul class="tech-list">
+              <li>HTML5 / CSS3</li>
+              <li>Vanilla JS</li>
+              <li>Cloudflare Pages</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag" data-i18n="projects.p2Tag">Dự án mẫu 02</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 data-i18n="projects.p2Title">Landing Page &amp; Portfolio</h3>
+            <p data-i18n="projects.p2Desc">
+              Mẫu giới thiệu dịch vụ hoặc sản phẩm cá nhân tập trung vào khả năng chuyển đổi, bố cục thoáng và thời gian tải tức thì.
+            </p>
+            <ul class="tech-list">
+              <li>UI Design</li>
+              <li>Responsive</li>
+              <li>SEO Ready</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag" data-i18n="projects.p3Tag">Dự án mẫu 03</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 data-i18n="projects.p3Title">Công cụ &amp; Tự động hóa</h3>
+            <p data-i18n="projects.p3Desc">
+              Không gian dành cho các dự án cá nhân tiếp theo của bạn — dễ dàng cập nhật thêm liên kết, hình ảnh và mô tả chi tiết.
+            </p>
+            <ul class="tech-list">
+              <li>Productivity</li>
+              <li>Workflow</li>
+              <li>Custom Tools</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="skills.kicker">03 / Kỹ năng</span>
+          <h2 class="section-title" data-i18n="skills.title">Công nghệ &amp; Nền tảng</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 data-i18n="skills.g1">Thiết kế &amp; Frontend</h3>
+            <div class="skill-tags">
+              <span>HTML5 &amp; CSS3</span>
+              <span>JavaScript</span>
+              <span>Responsive UI</span>
+              <span>Typography &amp; Layout</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skills.g2">Tên miền &amp; Triển khai</h3>
+            <div class="skill-tags">
+              <span>DNS &amp; Domain (iNET)</span>
+              <span>Email theo tên miền</span>
+              <span>Cloudflare Pages</span>
+              <span>HTTPS / SSL</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skills.g3">Công cụ &amp; Làm việc</h3>
+            <div class="skill-tags">
+              <span>Tối ưu hiệu năng</span>
+              <span>Quản lý dự án</span>
+              <span>Tài liệu hóa</span>
+              <span>Tự động hóa quy trình</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-info">
+            <span class="section-kicker" data-i18n="contact.kicker">04 / Liên hệ</span>
+            <h2 class="section-title" data-i18n="contact.title">Hãy cùng trao đổi</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Bạn có câu hỏi về dự án, muốn hợp tác kỹ thuật hoặc cần trao đổi công việc? Hãy gửi tin nhắn trực tiếp qua email hoặc biểu mẫu bên cạnh.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:hello@joshi.my" class="contact-link">hello@joshi.my</a>
+                  <button type="button" class="copy-mini" id="copyEmailBtn" data-i18n="contact.copy">Sao chép</button>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label" data-i18n="contact.locationLabel">Vị trí</span>
+                <span>Việt Nam (GMT+7)</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="senderName" data-i18n="form.name">Họ và tên</label>
+              <input type="text" id="senderName" name="name" required placeholder="Nguyễn Văn A" />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail" data-i18n="form.email">Email của bạn</label>
+              <input type="email" id="senderEmail" name="email" required placeholder="email@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage" data-i18n="form.message">Nội dung</label>
+              <textarea id="senderMessage" name="message" rows="4" required placeholder="Nội dung bạn muốn trao đổi..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">Gửi qua Email</button>
+            <p class="form-note" data-i18n="form.note">Biểu mẫu sẽ mở ứng dụng email mặc định của bạn để gửi tới hello@joshi.my.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow">2026</span> Lý Quốc Trọng (joshi.my). <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <a href="#top" class="back-top" data-i18n="footer.top">Lên đầu trang &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
