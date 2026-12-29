@@ -3,297 +3,595 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lý Quốc Trọng (Joshi) — Personal Portfolio | joshi.my</title>
-  <meta name="description" content="Trang cá nhân và hồ sơ năng lực của Lý Quốc Trọng (Joshi) — Phát triển phần mềm, quản trị hệ thống và xây dựng sản phẩm số." />
-  <meta property="og:title" content="Lý Quốc Trọng (Joshi) — joshi.my" />
-  <meta property="og:description" content="Phát triển phần mềm, quản trị hệ thống và xây dựng sản phẩm số." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://joshi.my" />
+  <title>joshi.my — Lý Quốc Trọng | Mocha Mousse Editorial Portfolio</title>
+  <meta name="description" content="Trang web cá nhân của Lý Quốc Trọng (Joshi) tại joshi.my — thiết kế theo phong cách editorial Mocha Mousse 2025 với motion cuộn mượt, bảng màu tương tác và bố cục hiện đại." />
   <link rel="icon" type="image/webp" href="logo.webp" />
   <link rel="apple-touch-icon" href="logo.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Trang chủ joshi.my">
-        <img src="logo.webp" alt="Logo joshi.my" class="brand-logo" width="34" height="34" />
-        <span class="brand-text">joshi<span class="brand-dot">.my</span></span>
+  <!-- Persistent Top Bar -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-left">
+      <a href="#hero" class="brand-lockup" aria-label="joshi.my home">
+        <img src="logo.webp" alt="Logo Joshi" class="brand-logo" width="34" height="34" />
+        <span class="brand-wordmark">JOSHI.MY</span>
+        <span class="brand-x" aria-hidden="true">×</span>
+        <span class="brand-edition">MOCHA 2025</span>
       </a>
+    </div>
 
-      <nav class="nav-links" id="navLinks" aria-label="Điều hướng chính">
-        <a href="#about" data-i18n="nav.about">Giới thiệu</a>
-        <a href="#projects" data-i18n="nav.projects">Dự án</a>
-        <a href="#skills" data-i18n="nav.skills">Kỹ năng</a>
-        <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
-      </nav>
-
-      <div class="header-actions">
-        <button type="button" class="lang-btn" id="langToggle" aria-label="Đổi ngôn ngữ">
-          EN
-        </button>
-        <a href="#contact" class="btn btn-sm btn-primary" data-i18n="nav.cta">Kết nối</a>
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
-          <span></span>
-          <span></span>
-        </button>
-      </div>
+    <div class="topbar-right">
+      <button type="button" class="topbar-lang" id="langToggle" aria-label="Chuyển ngôn ngữ">EN</button>
+      <a href="#contact" class="topbar-cta">
+        <span class="topbar-cta-label" data-i18n="nav.cta">Liên hệ ngay</span>
+        <span class="topbar-cta-arrow" aria-hidden="true">→</span>
+      </a>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="status-pill">
-            <span class="status-dot"></span>
-            <span data-i18n="hero.status">Sẵn sàng hợp tác &amp; kết nối • joshi.my</span>
+    <!-- Section 0: Hero + Sticky Editorial Reveal -->
+    <section class="hero-stage" id="hero">
+      <div class="hero-sticky">
+        <!-- Full-bleed hero backdrop (replace src/background easily later) -->
+        <div class="hero-media" id="heroMedia" aria-hidden="true">
+          <div class="hero-media-bg"></div>
+          <div class="hero-media-grain"></div>
+          <div class="hero-media-orb"></div>
+        </div>
+
+        <!-- Architectural hairline grid -->
+        <div class="hero-grid-lines" aria-hidden="true">
+          <span class="vline v1"></span>
+          <span class="vline v2"></span>
+          <span class="vline v3"></span>
+          <span class="hline h1"></span>
+          <span class="hline h2"></span>
+          <span class="hline h3"></span>
+        </div>
+
+        <!-- Hero Display Layer -->
+        <div class="hero-content" id="heroContent">
+          <div class="hero-meta hero-meta-tl">
+            <span class="sq sq-lime"></span>
+            <span>HEX #A47864</span>
+          </div>
+          <div class="hero-meta hero-meta-tr">
+            <span class="sq sq-lime"></span>
+            <span>MOCHA MOUSSE • 17-1230</span>
           </div>
 
-          <h1 class="hero-title">
-            <span data-i18n="hero.greeting">Xin chào, tôi là</span><br />
-            <span class="highlight">Lý Quốc Trọng</span> <span class="alias">(Joshi)</span>
+          <h1 class="hero-display" id="heroDisplay">
+            <span class="hd-row hd-row-1" data-i18n="hero.line1">LÝ QUỐC TRỌNG</span>
+            <span class="hd-row hd-row-2" data-i18n="hero.line2">DIGITAL STUDIO</span>
+            <span class="hd-row hd-row-3" data-i18n="hero.line3">WEB CAPSULE</span>
           </h1>
 
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
-            Tôi thiết kế và xây dựng các sản phẩm số, ứng dụng web hiện đại và trải nghiệm tối giản, chú trọng vào hiệu năng, thẩm mỹ và tính thực tiễn.
-          </p>
-
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary" data-i18n="hero.btnProjects">Xem dự án tiêu biểu</a>
-            <button type="button" class="btn btn-secondary" id="copyEmailHero">
-              <span data-i18n="hero.btnEmail">Sao chép Email: hello@joshi.my</span>
-            </button>
+          <div class="hero-meta hero-meta-bl">
+            <span class="sq sq-lime"></span>
+            <span data-i18n="hero.bl">THIẾT KẾ &amp; SÁNG TẠO SỐ • TP.HCM</span>
+          </div>
+          <div class="hero-meta hero-meta-br">
+            <span data-i18n="hero.scroll">CUỘN ĐỂ KHÁM PHÁ</span>
+            <span class="hero-scroll-arrow">↓</span>
           </div>
         </div>
 
-        <div class="hero-card-wrap">
-          <div class="profile-card">
-            <div class="profile-card-top">
-              <img src="logo.webp" alt="Logo Lý Quốc Trọng (Joshi)" class="avatar-logo" width="56" height="56" />
-              <div class="profile-meta">
-                <h2>Lý Quốc Trọng</h2>
-                <p>@joshi • Việt Nam</p>
+        <!-- Sliding Warm Sand Intro Panel -->
+        <div class="hero-reveal" id="heroReveal">
+          <div class="hero-reveal-sand">
+            <div class="micro-label">
+              <span class="sq sq-brown"></span>
+              <span data-i18n="intro.tag">GIỚI THIỆU • 01</span>
+            </div>
+            <p class="intro-big" data-i18n="intro.text">
+              Một không gian số tối giản, ấm áp và có chiều sâu — nơi ý tưởng, thẩm mỹ và chuyển động hòa quyện thành trải nghiệm web đáng nhớ.
+            </p>
+            <div class="intro-foot">
+              <a href="#gallery" class="pill-btn pill-brown">
+                <span data-i18n="intro.btn">Xem bộ sưu tập</span>
+                <span class="pill-arrow">→</span>
+              </a>
+              <span class="intro-note" data-i18n="intro.note">Thay ảnh cá nhân của bạn trong assets/ hoặc ngay trong HTML</span>
+            </div>
+          </div>
+
+          <!-- Floating Asset Card 001 -->
+          <div class="hero-asset-card">
+            <div class="asset-head">
+              <div class="micro-label">
+                <span class="sq sq-orange"></span>
+                <span>ASSET NO. 001</span>
               </div>
+              <span class="asset-type">RAW CACAO</span>
             </div>
-            <div class="profile-divider"></div>
-            <dl class="profile-specs">
-              <div>
-                <dt data-i18n="card.roleLabel">Lĩnh vực</dt>
-                <dd data-i18n="card.roleVal">Digital &amp; Web Design</dd>
-              </div>
-              <div>
-                <dt data-i18n="card.focusLabel">Trọng tâm</dt>
-                <dd data-i18n="card.focusVal">UI/UX, Web &amp; Automation</dd>
-              </div>
-              <div>
-                <dt data-i18n="card.domainLabel">Tên miền</dt>
-                <dd>joshi.my</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker" data-i18n="about.kicker">01 / Giới thiệu</span>
-          <h2 class="section-title" data-i18n="about.title">Tối giản trong thiết kế, chỉn chu trong vận hành</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-text">
-            <p data-i18n="about.p1">
-              Tôi yêu thích sự gọn gàng và hiệu quả trong từng sản phẩm: từ việc thiết kế giao diện web sạch sẽ, dễ dùng cho đến xây dựng các công cụ hỗ trợ công việc hằng ngày.
-            </p>
-            <p data-i18n="about.p2">
-              Mỗi dự án cá nhân đều được chăm chút từ bố cục, trải nghiệm người dùng cho đến tốc độ tải và khả năng mở rộng lâu dài.
-            </p>
-          </div>
-
-          <div class="pillars-grid">
-            <article class="pillar-card">
-              <div class="pillar-num">01</div>
-              <h3 data-i18n="about.c1Title">Thiết kế &amp; Giao diện</h3>
-              <p data-i18n="about.c1Desc">Ưu tiên sự tối giản, rõ ràng, hiển thị sắc nét trên cả máy tính lẫn điện thoại.</p>
-            </article>
-            <article class="pillar-card">
-              <div class="pillar-num">02</div>
-              <h3 data-i18n="about.c2Title">Phát triển Web</h3>
-              <p data-i18n="about.c2Desc">Xây dựng website tốc độ cao, chuẩn SEO và tối ưu trải nghiệm người dùng.</p>
-            </article>
-            <article class="pillar-card">
-              <div class="pillar-num">03</div>
-              <h3 data-i18n="about.c3Title">Vận hành &amp; Thương hiệu</h3>
-              <p data-i18n="about.c3Desc">Quản lý tên miền riêng, email chuyên nghiệp và hạ tầng triển khai ổn định.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section section-alt" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker" data-i18n="projects.kicker">02 / Dự án tiêu biểu</span>
-          <h2 class="section-title" data-i18n="projects.title">Những sản phẩm đã xây dựng</h2>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-tag" data-i18n="projects.p1Tag">Web • Identity</span>
-              <span class="project-year">2026</span>
-            </div>
-            <h3 data-i18n="projects.p1Title">joshi.my Personal Hub</h3>
-            <p data-i18n="projects.p1Desc">
-              Trang web cá nhân tối giản trên nền tảng tĩnh tốc độ cao, tích hợp song ngữ Việt/Anh và hệ thống định danh tên miền riêng.
-            </p>
-            <ul class="tech-list">
-              <li>HTML5 / CSS3</li>
-              <li>Vanilla JS</li>
-              <li>Cloudflare Pages</li>
-            </ul>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-tag" data-i18n="projects.p2Tag">Dự án mẫu 02</span>
-              <span class="project-year">2026</span>
-            </div>
-            <h3 data-i18n="projects.p2Title">Landing Page &amp; Portfolio</h3>
-            <p data-i18n="projects.p2Desc">
-              Mẫu giới thiệu dịch vụ hoặc sản phẩm cá nhân tập trung vào khả năng chuyển đổi, bố cục thoáng và thời gian tải tức thì.
-            </p>
-            <ul class="tech-list">
-              <li>UI Design</li>
-              <li>Responsive</li>
-              <li>SEO Ready</li>
-            </ul>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-tag" data-i18n="projects.p3Tag">Dự án mẫu 03</span>
-              <span class="project-year">2026</span>
-            </div>
-            <h3 data-i18n="projects.p3Title">Công cụ &amp; Tự động hóa</h3>
-            <p data-i18n="projects.p3Desc">
-              Không gian dành cho các dự án cá nhân tiếp theo của bạn — dễ dàng cập nhật thêm liên kết, hình ảnh và mô tả chi tiết.
-            </p>
-            <ul class="tech-list">
-              <li>Productivity</li>
-              <li>Workflow</li>
-              <li>Custom Tools</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker" data-i18n="skills.kicker">03 / Kỹ năng</span>
-          <h2 class="section-title" data-i18n="skills.title">Công nghệ &amp; Nền tảng</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h3 data-i18n="skills.g1">Thiết kế &amp; Frontend</h3>
-            <div class="skill-tags">
-              <span>HTML5 &amp; CSS3</span>
-              <span>JavaScript</span>
-              <span>Responsive UI</span>
-              <span>Typography &amp; Layout</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3 data-i18n="skills.g2">Tên miền &amp; Triển khai</h3>
-            <div class="skill-tags">
-              <span>DNS &amp; Domain (iNET)</span>
-              <span>Email theo tên miền</span>
-              <span>Cloudflare Pages</span>
-              <span>HTTPS / SSL</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3 data-i18n="skills.g3">Công cụ &amp; Làm việc</h3>
-            <div class="skill-tags">
-              <span>Tối ưu hiệu năng</span>
-              <span>Quản lý dự án</span>
-              <span>Tài liệu hóa</span>
-              <span>Tự động hóa quy trình</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section section-alt" id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <div class="contact-info">
-            <span class="section-kicker" data-i18n="contact.kicker">04 / Liên hệ</span>
-            <h2 class="section-title" data-i18n="contact.title">Hãy cùng trao đổi</h2>
-            <p class="contact-desc" data-i18n="contact.desc">
-              Bạn có câu hỏi về dự án, muốn hợp tác kỹ thuật hoặc cần trao đổi công việc? Hãy gửi tin nhắn trực tiếp qua email hoặc biểu mẫu bên cạnh.
-            </p>
-
-            <div class="contact-methods">
-              <div class="contact-item">
-                <span class="contact-label">Email</span>
-                <div class="contact-value-row">
-                  <a href="mailto:hello@joshi.my" class="contact-link">hello@joshi.my</a>
-                  <button type="button" class="copy-mini" id="copyEmailBtn" data-i18n="contact.copy">Sao chép</button>
+            <div class="asset-stage">
+              <span class="asset-bg-type">17</span>
+              <div class="asset-glow"></div>
+              <div class="asset-object" aria-hidden="true">
+                <div class="cacao-prism">
+                  <div class="prism-face pf-front"></div>
+                  <div class="prism-face pf-back"></div>
+                  <div class="prism-face pf-right"></div>
+                  <div class="prism-face pf-left"></div>
+                  <div class="prism-face pf-top"></div>
+                  <div class="prism-face pf-bottom"></div>
                 </div>
               </div>
-              <div class="contact-item">
-                <span class="contact-label" data-i18n="contact.locationLabel">Vị trí</span>
-                <span>Việt Nam (GMT+7)</span>
-              </div>
+            </div>
+            <div class="asset-foot">
+              <span>TRANSPARENT VISUAL</span>
+              <button type="button" class="expand-btn" data-preview="ASSET NO. 001 — RAW CACAO" data-desc="Vị trí ảnh nổi 01. Bạn có thể thay bằng ảnh 3D, chân dung hoặc mockup sản phẩm." aria-label="Phóng to Asset 001">↗</button>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <form class="contact-form" id="contactForm">
-            <div class="form-group">
-              <label for="senderName" data-i18n="form.name">Họ và tên</label>
-              <input type="text" id="senderName" name="name" required placeholder="Nguyễn Văn A" />
+    <!-- Section 1: Deep Espresso Infinite Marquee -->
+    <div class="marquee-band" aria-label="Mocha Mousse Marquee">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>PANTONE 17-1230 MOCHA MOUSSE</span>
+          <svg class="swirl-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c6.6 0 12 5.4 12 12s-5.4 12-12 12c-4.4 0-8-3.6-8-8s3.6-8 8-8c2.2 0 4 1.8 4 4s-1.8 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>JOSHI.MY • PERSONAL CAPSULE</span>
+          <svg class="swirl-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c6.6 0 12 5.4 12 12s-5.4 12-12 12c-4.4 0-8-3.6-8-8s3.6-8 8-8c2.2 0 4 1.8 4 4s-1.8 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>LÝ QUỐC TRỌNG • 2025</span>
+          <svg class="swirl-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c6.6 0 12 5.4 12 12s-5.4 12-12 12c-4.4 0-8-3.6-8-8s3.6-8 8-8c2.2 0 4 1.8 4 4s-1.8 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>PANTONE 17-1230 MOCHA MOUSSE</span>
+          <svg class="swirl-icon" viewBox="0 0 32 32"><path d="M16 4c6.6 0 12 5.4 12 12s-5.4 12-12 12c-4.4 0-8-3.6-8-8s3.6-8 8-8c2.2 0 4 1.8 4 4s-1.8 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>JOSHI.MY • PERSONAL CAPSULE</span>
+          <svg class="swirl-icon" viewBox="0 0 32 32"><path d="M16 4c6.6 0 12 5.4 12 12s-5.4 12-12 12c-4.4 0-8-3.6-8-8s3.6-8 8-8c2.2 0 4 1.8 4 4s-1.8 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>LÝ QUỐC TRỌNG • 2025</span>
+          <svg class="swirl-icon" viewBox="0 0 32 32"><path d="M16 4c6.6 0 12 5.4 12 12s-5.4 12-12 12c-4.4 0-8-3.6-8-8s3.6-8 8-8c2.2 0 4 1.8 4 4s-1.8 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: 5-Column Interactive Accordion -->
+    <section class="meaning-section" id="meaning">
+      <div class="meaning-header">
+        <div class="micro-label">
+          <span class="sq sq-brown"></span>
+          <span data-i18n="meaning.tag">GIÁ TRỊ CỐT LÕI • 02</span>
+        </div>
+        <h2 class="section-h2" data-i18n="meaning.title">A color rich in meaning</h2>
+      </div>
+
+      <div class="accordion-strip" id="accordionStrip">
+        <article class="acc-col is-active" tabindex="0">
+          <div class="acc-top">
+            <span class="acc-sq"></span>
+            <span class="acc-label">STABLE</span>
+          </div>
+          <div class="acc-visual">
+            <div class="acc-shape shape-arch"></div>
+          </div>
+          <div class="acc-body">
+            <h3>Stable</h3>
+            <p data-i18n="meaning.c1">Nền tảng vững chắc, bố cục cân bằng và rõ ràng — tạo cảm giác tin cậy ngay từ giây đầu tiên truy cập.</p>
+          </div>
+        </article>
+
+        <article class="acc-col" tabindex="0">
+          <div class="acc-top">
+            <span class="acc-sq"></span>
+            <span class="acc-label">NATURAL</span>
+          </div>
+          <div class="acc-visual">
+            <div class="acc-shape shape-pebble"></div>
+          </div>
+          <div class="acc-body">
+            <h3>Natural</h3>
+            <p data-i18n="meaning.c2">Chất liệu mộc mạc, chuyển động tự nhiên theo nhịp cuộn trang, không gượng ép hay rườm rà.</p>
+          </div>
+        </article>
+
+        <article class="acc-col" tabindex="0">
+          <div class="acc-top">
+            <span class="acc-sq"></span>
+            <span class="acc-label">DELICIOUS</span>
+          </div>
+          <div class="acc-visual">
+            <div class="acc-shape shape-drop"></div>
+          </div>
+          <div class="acc-body">
+            <h3>Delicious</h3>
+            <p data-i18n="meaning.c3">Từng chi tiết màu sắc, tương phản và font chữ được trau chuốt như một ấn phẩm nghệ thuật.</p>
+          </div>
+        </article>
+
+        <article class="acc-col" tabindex="0">
+          <div class="acc-top">
+            <span class="acc-sq"></span>
+            <span class="acc-label">COMFORTING</span>
+          </div>
+          <div class="acc-visual">
+            <div class="acc-shape shape-rings"></div>
+          </div>
+          <div class="acc-body">
+            <h3>Comforting</h3>
+            <p data-i18n="meaning.c4">Sắc nâu ấm của Mocha Mousse mang lại cảm giác dịu mắt, gần gũi và tinh tế trên mọi màn hình.</p>
+          </div>
+        </article>
+
+        <article class="acc-col" tabindex="0">
+          <div class="acc-top">
+            <span class="acc-sq"></span>
+            <span class="acc-label">AUTHENTIC</span>
+          </div>
+          <div class="acc-visual">
+            <div class="acc-shape shape-cube"></div>
+          </div>
+          <div class="acc-body">
+            <h3>Authentic</h3>
+            <p data-i18n="meaning.c5">Dấu ấn cá nhân rõ nét của Lý Quốc Trọng (joshi.my) — chân thực, hiện đại và dễ mở rộng.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Asymmetric Bento Asset Gallery -->
+    <section class="bento-section" id="gallery">
+      <div class="bento-grid">
+        <!-- Tall Sand Intro Card -->
+        <article class="bento-card bento-intro">
+          <div class="micro-label">
+            <span class="sq sq-brown"></span>
+            <span data-i18n="bento.tag">BỘ SƯU TẬP • 03</span>
+          </div>
+          <h2 class="bento-title" data-i18n="bento.title">A taste of what was in the capsule</h2>
+          <p class="bento-sub" data-i18n="bento.sub">
+            Tất cả các ô ảnh bên dưới được thiết kế sẵn tỷ lệ và hiệu ứng chuyển động. Bạn chỉ cần thay đường dẫn ảnh của riêng mình là hoàn thiện.
+          </p>
+          <div class="bento-actions">
+            <a href="#showcase" class="pill-btn pill-brown">
+              <span data-i18n="bento.btn1">Xem dự án</span>
+              <span class="pill-arrow">→</span>
+            </a>
+            <a href="#palette" class="pill-btn pill-ghost">
+              <span data-i18n="bento.btn2">Bảng màu</span>
+              <span class="pill-arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Vertical Serif Marquee Tile -->
+        <article class="bento-card bento-vmarquee">
+          <div class="vmarquee-wrap" aria-hidden="true">
+            <div class="vmarquee-track">
+              <span>MOCHA</span>
+              <span>MOUSSE</span>
+              <span>EDITORIAL</span>
+              <span>JOSHI.MY</span>
+              <span>MOCHA</span>
+              <span>MOUSSE</span>
+              <span>EDITORIAL</span>
+              <span>JOSHI.MY</span>
             </div>
-            <div class="form-group">
-              <label for="senderEmail" data-i18n="form.email">Email của bạn</label>
-              <input type="email" id="senderEmail" name="email" required placeholder="email@example.com" />
+          </div>
+          <div class="floating-rock"></div>
+          <div class="tile-meta">
+            <span>ASSET NO. 002</span>
+            <button type="button" class="expand-btn" data-preview="ASSET NO. 002 — VERTICAL TYPE" data-desc="Ô ảnh dọc kèm chữ Cinzel chạy thẳng đứng. Thay ảnh nền hoặc vật thể trung tâm tùy ý." aria-label="Phóng to Asset 002">↗</button>
+          </div>
+        </article>
+
+        <!-- Placeholder Macro Image Tile 003 -->
+        <article class="bento-card bento-photo tile-cacao">
+          <div class="photo-placeholder-badge">IMAGE SLOT 01</div>
+          <div class="tile-meta light">
+            <span>ASSET NO. 003 • SINGLE IMAGE</span>
+            <button type="button" class="expand-btn" data-preview="ASSET NO. 003 — TEXTURE STUDY" data-desc="Ô ảnh tỷ lệ vuông / chữ nhật tông nâu cacao. Thay bằng ảnh chụp của bạn sau." aria-label="Phóng to Asset 003">↗</button>
+          </div>
+        </article>
+
+        <!-- Lavender Send Pill Tile -->
+        <article class="bento-card bento-lavender">
+          <div class="lav-bg-serif">CINZEL</div>
+          <a href="#contact" class="pill-btn pill-lavender">
+            <span>Send</span>
+            <span class="pill-arrow">→</span>
+          </a>
+          <div class="tile-meta">
+            <span>ASSET NO. 004 • INTERACTION</span>
+            <button type="button" class="expand-btn" data-preview="ASSET NO. 004 — LAVENDER CTA" data-desc="Khối tương tác điểm nhấn sắc tím nhạt (#CDC5FC) kết hợp font Cinzel." aria-label="Phóng to Asset 004">↗</button>
+          </div>
+        </article>
+
+        <!-- Dark Espresso Horizontal Serif Marquee Tile -->
+        <article class="bento-card bento-dark-marquee">
+          <div class="mini-marquee">
+            <div class="mini-marquee-track">
+              <span>Ground the senses — </span>
+              <span>Ground the senses — </span>
+              <span>Ground the senses — </span>
+              <span>Ground the senses — </span>
             </div>
-            <div class="form-group">
-              <label for="senderMessage" data-i18n="form.message">Nội dung</label>
-              <textarea id="senderMessage" name="message" rows="4" required placeholder="Nội dung bạn muốn trao đổi..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">Gửi qua Email</button>
-            <p class="form-note" data-i18n="form.note">Biểu mẫu sẽ mở ứng dụng email mặc định của bạn để gửi tới hello@joshi.my.</p>
-          </form>
+          </div>
+          <div class="tile-meta light">
+            <span>ASSET NO. 005 • TYPOGRAPHY</span>
+            <button type="button" class="expand-btn" data-preview="ASSET NO. 005 — GROUND THE SENSES" data-desc="Dải chữ serif chạy ngang trên nền Espresso (#2D160B)." aria-label="Phóng to Asset 005">↗</button>
+          </div>
+        </article>
+
+        <!-- Wide Placeholder Editorial Tile 006 -->
+        <article class="bento-card bento-wide tile-cream-macro">
+          <div class="photo-placeholder-badge dark">IMAGE SLOT 02 — WIDE</div>
+          <div class="tile-meta">
+            <span>ASSET NO. 006 • EDITORIAL FRAME</span>
+            <button type="button" class="expand-btn" data-preview="ASSET NO. 006 — WIDE FRAME" data-desc="Khung ảnh ngang lớn — rất hợp để đặt ảnh banner, studio hoặc ảnh dự án nổi bật." aria-label="Phóng to Asset 006">↗</button>
+          </div>
+        </article>
+
+        <!-- Placeholder Tall Image Tile 007 -->
+        <article class="bento-card bento-photo tile-espresso-art">
+          <div class="photo-placeholder-badge">IMAGE SLOT 03</div>
+          <div class="tile-meta light">
+            <span>ASSET NO. 007 • PORTRAIT</span>
+            <button type="button" class="expand-btn" data-preview="ASSET NO. 007 — PORTRAIT SLOT" data-desc="Khung ảnh chân dung / phong cách cá nhân. Dễ dàng thay bằng ảnh thật." aria-label="Phóng to Asset 007">↗</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Sticky Horizontal Scroll Showcase (#5C4439) -->
+    <section class="showcase-stage" id="showcase">
+      <div class="showcase-sticky">
+        <div class="showcase-top">
+          <div class="micro-label light">
+            <span class="sq sq-lime"></span>
+            <span>SECTIONS AND CONTAINERS</span>
+          </div>
+          <span class="showcase-down" aria-hidden="true">↓</span>
+        </div>
+
+        <div class="showcase-track-wrap">
+          <div class="showcase-track" id="showcaseTrack">
+            <!-- Card 1: Electric Blue NO.01 -->
+            <article class="sc-card sc-blue">
+              <div class="sc-head">
+                <span class="sq sq-lime"></span>
+                <span>FEATURED 01</span>
+              </div>
+              <div class="sc-blue-big">NO.01</div>
+              <div class="sc-foot">
+                <h3>Electric Contrast</h3>
+                <p data-i18n="sc.c1">Điểm nhấn xanh cobalt #1A6BFC tạo sự phá cách trên nền nâu cacao trầm.</p>
+              </div>
+            </article>
+
+            <!-- Card 2: Split Editorial -->
+            <article class="sc-card sc-split">
+              <div class="sc-split-img">
+                <div class="photo-placeholder-badge">SHOWCASE 02</div>
+              </div>
+              <div class="sc-split-text">
+                <span class="sc-kicker">LAYOUT STUDY</span>
+                <h3>Editorial Split</h3>
+                <p data-i18n="sc.c2">Bố cục chia đôi tỷ lệ vàng kết hợp typography chặt chẽ và khoảng thở rộng.</p>
+              </div>
+            </article>
+
+            <!-- Card 3: Mocha Gradient Story -->
+            <article class="sc-card sc-mocha">
+              <div class="sc-head">
+                <span class="sq sq-orange"></span>
+                <span>STORY CARD</span>
+              </div>
+              <div class="sc-mocha-mid">
+                <span class="sc-serif">Mocha<br />Stories</span>
+              </div>
+              <div class="sc-foot">
+                <h3>joshi.my Capsule</h3>
+                <p data-i18n="sc.c3">Chuyển động cuộn ngang mượt mà khi người xem lướt dọc xuống trang.</p>
+              </div>
+            </article>
+
+            <!-- Card 4: Dark Minimal -->
+            <article class="sc-card sc-dark">
+              <div class="sc-head">
+                <span class="sq sq-lime"></span>
+                <span>SYSTEM</span>
+              </div>
+              <div class="sc-dark-logo">
+                <img src="logo.webp" alt="Logo Joshi" width="96" height="96" />
+              </div>
+              <div class="sc-foot">
+                <h3>Brand Identity</h3>
+                <p data-i18n="sc.c4">Logo gốc của bạn hòa hợp trọn vẹn trong hệ thống màu sắc &amp; grid.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="showcase-bottom">
+          <h2 class="showcase-h2" data-i18n="showcase.title">Thoughtfully-shaped sections and containers</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Morphing Curtain -> 5-Swatch Pantone Palette Switcher -->
+    <section class="palette-stage" id="palette">
+      <div class="palette-sticky">
+        <div class="palette-curtain" id="paletteCurtain" aria-hidden="true"></div>
+
+        <div class="palette-header">
+          <div class="micro-label">
+            <span class="sq sq-brown"></span>
+            <span id="paletteName">SUBTLE CONTRASTS</span>
+          </div>
+          <h2 class="palette-h2" data-i18n="palette.title">Expand your palette</h2>
+          <div class="palette-tabs" role="tablist" aria-label="Chọn bảng màu">
+            <button type="button" class="ptab is-active" data-palette="0" role="tab" aria-selected="true">Subtle Contrasts</button>
+            <button type="button" class="ptab" data-palette="1" role="tab" aria-selected="false">Uniquely Balanced</button>
+            <button type="button" class="ptab" data-palette="2" role="tab" aria-selected="false">Floral Pathways</button>
+          </div>
+        </div>
+
+        <div class="swatch-grid" id="swatchGrid">
+          <button type="button" class="swatch" data-slot="0" aria-label="Copy color hex">
+            <span class="swatch-paint"></span>
+            <span class="swatch-info"><strong></strong><small>COPY COLOR HEX</small></span>
+          </button>
+          <button type="button" class="swatch" data-slot="1" aria-label="Copy color hex">
+            <span class="swatch-paint"></span>
+            <span class="swatch-info"><strong></strong><small>COPY COLOR HEX</small></span>
+          </button>
+          <button type="button" class="swatch is-center" data-slot="2" aria-label="Copy Mocha Mousse hex">
+            <span class="swatch-paint" style="background:#A47864"></span>
+            <span class="swatch-info"><strong>#A47864</strong><small>MOCHA MOUSSE • COPY HEX</small></span>
+          </button>
+          <button type="button" class="swatch" data-slot="3" aria-label="Copy color hex">
+            <span class="swatch-paint"></span>
+            <span class="swatch-info"><strong></strong><small>COPY COLOR HEX</small></span>
+          </button>
+          <button type="button" class="swatch" data-slot="4" aria-label="Copy color hex">
+            <span class="swatch-paint"></span>
+            <span class="swatch-info"><strong></strong><small>COPY COLOR HEX</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Draggable Sticker Playground CTA (#A47864) -->
+    <section class="playground-section" id="contact">
+      <div class="pg-top">
+        <div class="micro-label dark">
+          <span class="sq sq-espresso"></span>
+          <span>PANTONE 17-1230 • JOSHI.MY</span>
+        </div>
+        <span class="pg-hint" data-i18n="pg.hint">Thử kéo thả các vật thể xung quanh →</span>
+      </div>
+
+      <div class="pg-stage" id="pgStage">
+        <h2 class="pg-display">MOCHA<br />MOUSSE</h2>
+
+        <!-- Draggable Sticker Cutouts -->
+        <div class="sticker st-1" style="left:8%; top:14%;">
+          <span class="drag-pill">DRAG</span>
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M60 4 L72 46 L116 60 L72 74 L60 116 L48 74 L4 60 L48 46 Z" fill="#F8F6F2"/>
+          </svg>
+        </div>
+
+        <div class="sticker st-2" style="right:10%; top:12%;">
+          <span class="drag-pill">DRAG</span>
+          <div class="sticker-logo-wrap">
+            <img src="logo.webp" alt="Logo Joshi Sticker" width="88" height="88" draggable="false" />
+          </div>
+        </div>
+
+        <div class="sticker st-3" style="left:16%; bottom:18%;">
+          <span class="drag-pill">DRAG</span>
+          <svg viewBox="0 0 140 140" aria-hidden="true">
+            <rect x="20" y="20" width="100" height="100" rx="28" fill="#533527"/>
+            <circle cx="70" cy="70" r="24" fill="#DEFF00"/>
+          </svg>
+        </div>
+
+        <div class="sticker st-4" style="right:18%; bottom:16%;">
+          <span class="drag-pill">DRAG</span>
+          <svg viewBox="0 0 150 90" aria-hidden="true">
+            <rect x="6" y="6" width="138" height="78" rx="39" fill="none" stroke="#F8F6F2" stroke-width="4"/>
+            <text x="75" y="53" text-anchor="middle" fill="#F8F6F2" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="600">2025</text>
+          </svg>
+        </div>
+
+        <div class="sticker st-5" style="left:45%; top:8%;">
+          <span class="drag-pill">DRAG</span>
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="44" fill="#CDC5FC"/>
+            <circle cx="50" cy="50" r="18" fill="#2D160B"/>
+          </svg>
+        </div>
+
+        <div class="sticker st-6" style="right:36%; bottom:10%;">
+          <span class="drag-pill">DRAG</span>
+          <svg viewBox="0 0 110 110" aria-hidden="true">
+            <path d="M55 10 C82 10 100 32 95 60 C90 88 65 102 38 96 C12 90 6 62 18 36 C28 16 40 10 55 10 Z" fill="#2D160B"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="pg-bottom">
+        <p class="pg-cta-text" data-i18n="pg.cta">Craft your next project with joshi.my</p>
+        <div class="pg-cta-btns">
+          <button type="button" class="pill-btn pill-white" id="copyEmailBtn">
+            <span>hello@joshi.my</span>
+            <span class="pill-arrow">→</span>
+          </button>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer (#0E0E0E) -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="yearNow">2026</span> Lý Quốc Trọng (joshi.my). <span data-i18n="footer.rights">All rights reserved.</span></p>
-      <a href="#top" class="back-top" data-i18n="footer.top">Lên đầu trang &uarr;</a>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="logo.webp" alt="Logo Joshi" width="38" height="38" />
+          <span>JOSHI.MY</span>
+        </div>
+        <p data-i18n="footer.desc">
+          Trang web cá nhân của Lý Quốc Trọng (Joshi). Lấy cảm hứng từ bảng màu Pantone Color of the Year 2025 — Mocha Mousse (#A47864).
+        </p>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <div class="footer-cols">
+        <div>
+          <h4>SECTIONS</h4>
+          <a href="#hero">Home</a>
+          <a href="#meaning">Meaning</a>
+          <a href="#gallery">Capsule</a>
+          <a href="#showcase">Showcase</a>
+        </div>
+        <div>
+          <h4>PALETTE</h4>
+          <a href="#palette">Subtle Contrasts</a>
+          <a href="#palette">Uniquely Balanced</a>
+          <a href="#palette">Floral Pathways</a>
+        </div>
+        <div>
+          <h4>CONNECT</h4>
+          <a href="mailto:hello@joshi.my">hello@joshi.my</a>
+          <a href="https://github.com/3phutvuiii-del/web-joshi" target="_blank" rel="noopener">GitHub Repo</a>
+          <a href="#contact">Playground</a>
+        </div>
+        <div>
+          <h4>META</h4>
+          <span>TP. Hồ Chí Minh</span>
+          <span>GMT+7</span>
+          <span>© 2026 joshi.my</span>
+        </div>
+      </div>
     </div>
   </footer>
+
+  <!-- Lightbox Modal for Asset Previews -->
+  <div class="modal-backdrop" id="previewModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Đóng">×</button>
+      <div class="micro-label">
+        <span class="sq sq-orange"></span>
+        <span>IMAGE PLACEHOLDER PREVIEW</span>
+      </div>
+      <h3 id="modalTitle">ASSET</h3>
+      <p id="modalDesc"></p>
+      <div class="modal-frame">
+        <span>Khu vực ảnh thay thế</span>
+      </div>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>

@@ -1,206 +1,324 @@
 const EMAIL = "hello@joshi.my";
 
-const translations = {
+/* ========== BILINGUAL COPY ========== */
+const i18n = {
   vi: {
-    "nav.about": "Giới thiệu",
-    "nav.projects": "Dự án",
-    "nav.skills": "Kỹ năng",
-    "nav.contact": "Liên hệ",
-    "nav.cta": "Kết nối",
-    "hero.status": "Sẵn sàng hợp tác & kết nối • joshi.my",
-    "hero.greeting": "Xin chào, tôi là",
-    "hero.subtitle":
-      "Tôi thiết kế và xây dựng các sản phẩm số, ứng dụng web hiện đại và trải nghiệm tối giản, chú trọng vào hiệu năng, thẩm mỹ và tính thực tiễn.",
-    "hero.btnProjects": "Xem dự án tiêu biểu",
-    "hero.btnEmail": "Sao chép Email: hello@joshi.my",
-    "card.roleLabel": "Lĩnh vực",
-    "card.roleVal": "Digital & Web Design",
-    "card.focusLabel": "Trọng tâm",
-    "card.focusVal": "UI/UX, Web & Automation",
-    "card.domainLabel": "Tên miền",
-    "about.kicker": "01 / Giới thiệu",
-    "about.title": "Tối giản trong thiết kế, chỉn chu trong vận hành",
-    "about.p1":
-      "Tôi yêu thích sự gọn gàng và hiệu quả trong từng sản phẩm: từ việc thiết kế giao diện web sạch sẽ, dễ dùng cho đến xây dựng các công cụ hỗ trợ công việc hằng ngày.",
-    "about.p2":
-      "Mỗi dự án cá nhân đều được chăm chút từ bố cục, trải nghiệm người dùng cho đến tốc độ tải và khả năng mở rộng lâu dài.",
-    "about.c1Title": "Thiết kế & Giao diện",
-    "about.c1Desc": "Ưu tiên sự tối giản, rõ ràng, hiển thị sắc nét trên cả máy tính lẫn điện thoại.",
-    "about.c2Title": "Phát triển Web",
-    "about.c2Desc": "Xây dựng website tốc độ cao, chuẩn SEO và tối ưu trải nghiệm người dùng.",
-    "about.c3Title": "Vận hành & Thương hiệu",
-    "about.c3Desc": "Quản lý tên miền riêng, email chuyên nghiệp và hạ tầng triển khai ổn định.",
-    "projects.kicker": "02 / Dự án tiêu biểu",
-    "projects.title": "Những sản phẩm đã xây dựng",
-    "projects.p1Tag": "Web • Identity",
-    "projects.p1Title": "joshi.my Personal Hub",
-    "projects.p1Desc":
-      "Trang web cá nhân tối giản trên nền tảng tĩnh tốc độ cao, tích hợp song ngữ Việt/Anh và hệ thống định danh tên miền riêng.",
-    "projects.p2Tag": "Dự án mẫu 02",
-    "projects.p2Title": "Landing Page & Portfolio",
-    "projects.p2Desc":
-      "Mẫu giới thiệu dịch vụ hoặc sản phẩm cá nhân tập trung vào khả năng chuyển đổi, bố cục thoáng và thời gian tải tức thì.",
-    "projects.p3Tag": "Dự án mẫu 03",
-    "projects.p3Title": "Công cụ & Tự động hóa",
-    "projects.p3Desc":
-      "Không gian dành cho các dự án cá nhân tiếp theo của bạn — dễ dàng cập nhật thêm liên kết, hình ảnh và mô tả chi tiết.",
-    "skills.kicker": "03 / Kỹ năng",
-    "skills.title": "Công nghệ & Nền tảng",
-    "skills.g1": "Thiết kế & Frontend",
-    "skills.g2": "Tên miền & Triển khai",
-    "skills.g3": "Công cụ & Làm việc",
-    "contact.kicker": "04 / Liên hệ",
-    "contact.title": "Hãy cùng trao đổi",
-    "contact.desc":
-      "Bạn có câu hỏi về dự án, muốn hợp tác kỹ thuật hoặc cần trao đổi công việc? Hãy gửi tin nhắn trực tiếp qua email hoặc biểu mẫu bên cạnh.",
-    "contact.copy": "Sao chép",
-    "contact.locationLabel": "Vị trí",
-    "form.name": "Họ và tên",
-    "form.email": "Email của bạn",
-    "form.message": "Nội dung",
-    "form.submit": "Gửi qua Email",
-    "form.note": "Biểu mẫu sẽ mở ứng dụng email mặc định của bạn để gửi tới hello@joshi.my.",
-    "footer.rights": "All rights reserved.",
-    "footer.top": "Lên đầu trang ↑",
-    "toast.copied": "Đã sao chép: hello@joshi.my",
+    "nav.cta": "Liên hệ ngay",
+    "hero.line1": "LÝ QUỐC TRỌNG",
+    "hero.line2": "DIGITAL STUDIO",
+    "hero.line3": "WEB CAPSULE",
+    "hero.bl": "THIẾT KẾ & SÁNG TẠO SỐ • TP.HCM",
+    "hero.scroll": "CUỘN ĐỂ KHÁM PHÁ",
+    "intro.tag": "GIỚI THIỆU • 01",
+    "intro.text":
+      "Một không gian số tối giản, ấm áp và có chiều sâu — nơi ý tưởng, thẩm mỹ và chuyển động hòa quyện thành trải nghiệm web đáng nhớ.",
+    "intro.btn": "Xem bộ sưu tập",
+    "intro.note": "Sẵn sàng để bạn thay ảnh cá nhân bất cứ lúc nào",
+    "meaning.tag": "GIÁ TRỊ CỐT LÕI • 02",
+    "meaning.title": "A color rich in meaning",
+    "meaning.c1":
+      "Nền tảng vững chắc, bố cục cân bằng và rõ ràng — tạo cảm giác tin cậy ngay từ giây đầu tiên truy cập.",
+    "meaning.c2":
+      "Chất liệu mộc mạc, chuyển động tự nhiên theo nhịp cuộn trang, không gượng ép hay rườm rà.",
+    "meaning.c3":
+      "Từng chi tiết màu sắc, tương phản và font chữ được trau chuốt như một ấn phẩm nghệ thuật.",
+    "meaning.c4":
+      "Sắc nâu ấm của Mocha Mousse mang lại cảm giác dịu mắt, gần gũi và tinh tế trên mọi màn hình.",
+    "meaning.c5":
+      "Dấu ấn cá nhân rõ nét của Lý Quốc Trọng (joshi.my) — chân thực, hiện đại và dễ mở rộng.",
+    "bento.tag": "BỘ SƯU TẬP • 03",
+    "bento.title": "A taste of what was in the capsule",
+    "bento.sub":
+      "Tất cả các ô ảnh bên dưới được thiết kế sẵn tỷ lệ và hiệu ứng chuyển động. Bạn chỉ cần thay đường dẫn ảnh của riêng mình là hoàn thiện.",
+    "bento.btn1": "Xem dự án",
+    "bento.btn2": "Bảng màu",
+    "showcase.title": "Thoughtfully-shaped sections and containers",
+    "sc.c1": "Điểm nhấn xanh cobalt #1A6BFC tạo sự phá cách trên nền nâu cacao trầm.",
+    "sc.c2": "Bố cục chia đôi tỷ lệ vàng kết hợp typography chặt chẽ và khoảng thở rộng.",
+    "sc.c3": "Chuyển động cuộn ngang mượt mà khi người xem lướt dọc xuống trang.",
+    "sc.c4": "Logo gốc của bạn hòa hợp trọn vẹn trong hệ thống màu sắc & grid.",
+    "palette.title": "Expand your palette",
+    "pg.hint": "Thử kéo thả các vật thể xung quanh →",
+    "pg.cta": "Craft your next project with joshi.my",
+    "footer.desc":
+      "Trang web cá nhân của Lý Quốc Trọng (Joshi). Lấy cảm hứng từ bảng màu Pantone Color of the Year 2025 — Mocha Mousse (#A47864).",
   },
   en: {
-    "nav.about": "About",
-    "nav.projects": "Projects",
-    "nav.skills": "Skills",
-    "nav.contact": "Contact",
     "nav.cta": "Get in touch",
-    "hero.status": "Open to connect & collaborate • joshi.my",
-    "hero.greeting": "Hello, I'm",
-    "hero.subtitle":
-      "I design and build digital products, modern web applications, and clean minimalist experiences focused on performance, aesthetics, and practicality.",
-    "hero.btnProjects": "View featured work",
-    "hero.btnEmail": "Copy Email: hello@joshi.my",
-    "card.roleLabel": "Field",
-    "card.roleVal": "Digital & Web Design",
-    "card.focusLabel": "Focus",
-    "card.focusVal": "UI/UX, Web & Automation",
-    "card.domainLabel": "Domain",
-    "about.kicker": "01 / About",
-    "about.title": "Minimal in design, dependable in execution",
-    "about.p1":
-      "I value clarity and efficiency in every product: from crafting clean, intuitive web interfaces to building practical tools for everyday workflows.",
-    "about.p2":
-      "Every personal project is carefully structured around layout, user experience, loading speed, and long-term maintainability.",
-    "about.c1Title": "Design & Interface",
-    "about.c1Desc": "Prioritizing minimalism and clarity across both desktop and mobile screens.",
-    "about.c2Title": "Web Development",
-    "about.c2Desc": "Building fast, SEO-ready static websites with smooth user interactions.",
-    "about.c3Title": "Brand & Operations",
-    "about.c3Desc": "Managing custom domains, professional email, and reliable cloud hosting.",
-    "projects.kicker": "02 / Featured Projects",
-    "projects.title": "Selected Work",
-    "projects.p1Tag": "Web • Identity",
-    "projects.p1Title": "joshi.my Personal Hub",
-    "projects.p1Desc":
-      "Clean, fast static personal website with bilingual VI/EN support and custom domain identity.",
-    "projects.p2Tag": "Sample Project 02",
-    "projects.p2Title": "Landing Page & Portfolio",
-    "projects.p2Desc":
-      "Personal showcase template focused on clear messaging, breathable layout, and instant load times.",
-    "projects.p3Tag": "Sample Project 03",
-    "projects.p3Title": "Tools & Automation",
-    "projects.p3Desc":
-      "A dedicated slot for your upcoming personal projects — easy to update with links, visuals, and details.",
-    "skills.kicker": "03 / Skills",
-    "skills.title": "Tech & Platforms",
-    "skills.g1": "Design & Frontend",
-    "skills.g2": "Domain & Deployment",
-    "skills.g3": "Tools & Workflow",
-    "contact.kicker": "04 / Contact",
-    "contact.title": "Let's talk",
-    "contact.desc":
-      "Have a question about a project, technical collaboration, or work inquiry? Reach out directly via email or the form.",
-    "contact.copy": "Copy",
-    "contact.locationLabel": "Location",
-    "form.name": "Your name",
-    "form.email": "Your email",
-    "form.message": "Message",
-    "form.submit": "Send via Email",
-    "form.note": "This form opens your default email client addressed to hello@joshi.my.",
-    "footer.rights": "All rights reserved.",
-    "footer.top": "Back to top ↑",
-    "toast.copied": "Copied: hello@joshi.my",
+    "hero.line1": "LY QUOC TRONG",
+    "hero.line2": "DIGITAL STUDIO",
+    "hero.line3": "WEB CAPSULE",
+    "hero.bl": "DESIGN & DIGITAL CRAFT • HCMC",
+    "hero.scroll": "SCROLL TO EXPLORE",
+    "intro.tag": "INTRO • 01",
+    "intro.text":
+      "A warm, tactile digital space where concept, editorial typography, and scroll-linked motion come together into one memorable web experience.",
+    "intro.btn": "Explore capsule",
+    "intro.note": "Ready for you to swap in your own photos anytime",
+    "meaning.tag": "CORE VALUES • 02",
+    "meaning.title": "A color rich in meaning",
+    "meaning.c1":
+      "Grounded structure and balanced composition that immediately inspire trust and clarity.",
+    "meaning.c2":
+      "Organic textures and fluid motion that respond effortlessly as you scroll through the page.",
+    "meaning.c3":
+      "Every shade, contrast ratio, and letterform is tuned like a crafted print publication.",
+    "meaning.c4":
+      "The warm hue of Mocha Mousse brings calm, effortless elegance to every viewport.",
+    "meaning.c5":
+      "Built uniquely around Lý Quốc Trọng (joshi.my) — authentic, modern, and easy to extend.",
+    "bento.tag": "CAPSULE • 03",
+    "bento.title": "A taste of what was in the capsule",
+    "bento.sub":
+      "Every visual slot below comes with built-in proportions and motion. Simply drop in your own photography when ready.",
+    "bento.btn1": "View showcase",
+    "bento.btn2": "Color palette",
+    "showcase.title": "Thoughtfully-shaped sections and containers",
+    "sc.c1": "Electric cobalt #1A6BFC accent cutting cleanly across deep cocoa.",
+    "sc.c2": "Golden-ratio split layout balancing crisp display type with open space.",
+    "sc.c3": "Smooth scroll-linked horizontal track driven by natural vertical scrolling.",
+    "sc.c4": "Your original logo seamlessly integrated into the grid & color system.",
+    "palette.title": "Expand your palette",
+    "pg.hint": "Try dragging the objects around →",
+    "pg.cta": "Craft your next project with joshi.my",
+    "footer.desc":
+      "Personal website of Lý Quốc Trọng (Joshi). Inspired by the Pantone Color of the Year 2025 — Mocha Mousse (#A47864).",
   },
 };
 
 let currentLang = "vi";
+const langBtn = document.getElementById("langToggle");
 
-const toastEl = document.getElementById("toast");
-let toastTimer = null;
-
-function showToast(message) {
-  toastEl.textContent = message;
-  toastEl.classList.add("show");
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2400);
-}
-
-function applyLanguage(lang) {
+function setLang(lang) {
   currentLang = lang;
   document.documentElement.lang = lang;
-  const dict = translations[lang];
+  const dict = i18n[lang];
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (dict[key]) el.textContent = dict[key];
   });
-  document.getElementById("langToggle").textContent = lang === "vi" ? "EN" : "VI";
+  langBtn.textContent = lang === "vi" ? "EN" : "VI";
+}
+langBtn.addEventListener("click", () => setLang(currentLang === "vi" ? "en" : "vi"));
+
+/* ========== TOAST ========== */
+const toast = document.getElementById("toast");
+let toastTimer = null;
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
 }
 
-document.getElementById("langToggle").addEventListener("click", () => {
-  applyLanguage(currentLang === "vi" ? "en" : "vi");
-});
+/* ========== SCROLL-LINKED MOTION ENGINE ========== */
+const topbar = document.getElementById("topbar");
+const heroStage = document.getElementById("hero");
+const heroSticky = heroStage.querySelector(".hero-sticky");
+const heroMedia = document.getElementById("heroMedia");
+const heroReveal = document.getElementById("heroReveal");
 
-// Mobile menu
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+const showcaseStage = document.getElementById("showcase");
+const showcaseTrack = document.getElementById("showcaseTrack");
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
+const paletteStage = document.getElementById("palette");
+const paletteCurtain = document.getElementById("paletteCurtain");
 
-navLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
+function clamp(v, min = 0, max = 1) {
+  return Math.max(min, Math.min(max, v));
+}
+
+function getProgress(section) {
+  const rect = section.getBoundingClientRect();
+  const total = Math.max(1, section.offsetHeight - window.innerHeight);
+  return clamp(-rect.top / total);
+}
+
+let ticking = false;
+function updateScrollEffects() {
+  ticking = false;
+
+  // 1. Hero sticky invert + sliding sand reveal panel
+  const hp = getProgress(heroStage);
+  const invertP = clamp((hp - 0.14) / 0.25);
+  heroMedia.style.opacity = String(1 - invertP);
+  heroSticky.classList.toggle("is-inverted", invertP > 0.5);
+  topbar.classList.toggle("is-scrolled", hp > 0.24);
+
+  const revealP = clamp((hp - 0.34) / 0.52);
+  heroReveal.style.transform = `translate3d(0, ${(1 - revealP) * 100}%, 0)`;
+
+  // 2. Sticky horizontal scroll showcase
+  const sp = getProgress(showcaseStage);
+  const maxShift = Math.max(0, showcaseTrack.scrollWidth - window.innerWidth + 64);
+  showcaseTrack.style.transform = `translate3d(${-sp * maxShift}px, 0, 0)`;
+
+  // 3. Morphing cocoa curtain shrinking into center Mocha Mousse swatch
+  const pp = getProgress(paletteStage);
+  const curtainP = clamp(pp / 0.55);
+  const insetX = curtainP * 42;
+  const insetY = curtainP * 24;
+  paletteCurtain.style.clipPath = `inset(${insetY}% ${insetX}% ${insetY}% ${insetX}%)`;
+  paletteCurtain.style.opacity = String(clamp(1 - (pp - 0.38) / 0.22));
+}
+
+window.addEventListener("scroll", () => {
+  if (!ticking) {
+    ticking = true;
+    requestAnimationFrame(updateScrollEffects);
+  }
+}, { passive: true });
+window.addEventListener("resize", updateScrollEffects);
+updateScrollEffects();
+
+/* ========== 5-COLUMN ACCORDION ========== */
+const accCols = document.querySelectorAll(".acc-col");
+accCols.forEach((col) => {
+  const activate = () => {
+    accCols.forEach((c) => c.classList.remove("is-active"));
+    col.classList.add("is-active");
+  };
+  col.addEventListener("click", activate);
+  col.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      activate();
+    }
   });
 });
 
-// Copy email
-async function copyEmail() {
+/* ========== 5-SWATCH PALETTE SWITCHER ========== */
+const palettes = [
+  {
+    name: "SUBTLE CONTRASTS",
+    colors: ["#436374", "#B09382", "#A47864", "#6A5650", "#869AA3"],
+  },
+  {
+    name: "UNIQUELY BALANCED",
+    colors: ["#FF9786", "#9E4D8B", "#A47864", "#0077A8", "#D9AE48"],
+  },
+  {
+    name: "FLORAL PATHWAYS",
+    colors: ["#7091C8", "#A691B9", "#A47864", "#CBA695", "#D6CFC4"],
+  },
+];
+
+const paletteNameEl = document.getElementById("paletteName");
+const swatches = document.querySelectorAll(".swatch");
+const ptabs = document.querySelectorAll(".ptab");
+
+function applyPalette(idx) {
+  const pal = palettes[idx];
+  paletteNameEl.textContent = pal.name;
+  ptabs.forEach((t, i) => {
+    const active = i === idx;
+    t.classList.toggle("is-active", active);
+    t.setAttribute("aria-selected", String(active));
+  });
+  swatches.forEach((sw, i) => {
+    const hex = pal.colors[i];
+    const paint = sw.querySelector(".swatch-paint");
+    const label = sw.querySelector("strong");
+    sw.dataset.hex = hex;
+    paint.style.clipPath = "inset(100% 0 0 0)";
+    setTimeout(() => {
+      paint.style.backgroundColor = hex;
+      paint.style.clipPath = "inset(0 0 0 0)";
+      label.textContent = hex;
+    }, i * 55);
+  });
+}
+
+ptabs.forEach((tab) => {
+  tab.addEventListener("click", () => applyPalette(Number(tab.dataset.palette)));
+});
+
+swatches.forEach((sw) => {
+  sw.addEventListener("click", async () => {
+    const hex = sw.dataset.hex || "#A47864";
+    try {
+      await navigator.clipboard.writeText(hex);
+    } catch {
+      const tmp = document.createElement("input");
+      tmp.value = hex;
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand("copy");
+      document.body.removeChild(tmp);
+    }
+    showToast(`Copied ${hex}`);
+  });
+});
+
+applyPalette(0);
+
+/* ========== DRAGGABLE STICKER PLAYGROUND ========== */
+const stickers = document.querySelectorAll(".sticker");
+let topZ = 10;
+
+stickers.forEach((el) => {
+  let dragging = false;
+  let startX = 0, startY = 0;
+  let offsetX = 0, offsetY = 0;
+
+  el.addEventListener("pointerdown", (e) => {
+    dragging = true;
+    topZ += 1;
+    el.style.zIndex = String(topZ);
+    el.classList.add("is-dragging");
+    startX = e.clientX - offsetX;
+    startY = e.clientY - offsetY;
+    el.setPointerCapture(e.pointerId);
+  });
+
+  el.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    offsetX = e.clientX - startX;
+    offsetY = e.clientY - startY;
+    el.style.transform = `translate3d(${offsetX}px, ${offsetY}px, 0) rotate(${offsetX * 0.04}deg)`;
+  });
+
+  const endDrag = () => {
+    dragging = false;
+    el.classList.remove("is-dragging");
+  };
+  el.addEventListener("pointerup", endDrag);
+  el.addEventListener("pointercancel", endDrag);
+});
+
+/* ========== COPY EMAIL ========== */
+document.getElementById("copyEmailBtn").addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(EMAIL);
   } catch {
-    const temp = document.createElement("input");
-    temp.value = EMAIL;
-    document.body.appendChild(temp);
-    temp.select();
+    const tmp = document.createElement("input");
+    tmp.value = EMAIL;
+    document.body.appendChild(tmp);
+    tmp.select();
     document.execCommand("copy");
-    document.body.removeChild(temp);
+    document.body.removeChild(tmp);
   }
-  showToast(translations[currentLang]["toast.copied"]);
-}
-
-document.getElementById("copyEmailHero").addEventListener("click", copyEmail);
-document.getElementById("copyEmailBtn").addEventListener("click", copyEmail);
-
-// Mailto form
-document.getElementById("contactForm").addEventListener("submit", (e) => {
-  e.preventDefault();
-  const name = document.getElementById("senderName").value.trim();
-  const email = document.getElementById("senderEmail").value.trim();
-  const message = document.getElementById("senderMessage").value.trim();
-
-  const subject = encodeURIComponent(`[joshi.my] Liên hệ từ ${name}`);
-  const body = encodeURIComponent(`Họ tên: ${name}\nEmail: ${email}\n\nNội dung:\n${message}`);
-  window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+  showToast(`Copied ${EMAIL}`);
 });
 
-// Footer year
-document.getElementById("yearNow").textContent = String(new Date().getFullYear());
+/* ========== PREVIEW MODAL ========== */
+const modal = document.getElementById("previewModal");
+const modalTitle = document.getElementById("modalTitle");
+const modalDesc = document.getElementById("modalDesc");
+const modalClose = document.getElementById("modalClose");
+
+document.querySelectorAll("[data-preview]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    modalTitle.textContent = btn.dataset.preview;
+    modalDesc.textContent = btn.dataset.desc;
+    modal.hidden = false;
+  });
+});
+
+modalClose.addEventListener("click", () => (modal.hidden = true));
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) modal.hidden = true;
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") modal.hidden = true;
+});
