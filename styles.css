@@ -88,15 +88,13 @@ a {
   font-size: 1.1rem;
 }
 
-.brand-mark {
-  width: 32px;
-  height: 32px;
+.brand-logo {
+  width: 34px;
+  height: 34px;
   border-radius: 9px;
-  background: var(--text);
-  color: #ffffff;
-  display: grid;
-  place-items: center;
-  font-size: 0.95rem;
+  object-fit: cover;
+  background: #000000;
+  display: block;
 }
 
 .brand-dot {
@@ -288,17 +286,13 @@ a {
   gap: 16px;
 }
 
-.avatar-monogram {
+.avatar-logo {
   width: 56px;
   height: 56px;
   border-radius: 14px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.25rem;
-  display: grid;
-  place-items: center;
+  object-fit: cover;
+  background: #000000;
+  display: block;
   flex-shrink: 0;
 }
 

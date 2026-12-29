@@ -1,0 +1,30 @@
+HƯỚNG DẪN ĐƯA WEBSITE joshi.my LÊN MẠNG (MIỄN PHÍ) & TRỎ TÊN MIỀN TRÊN iNET
+=============================================================================
+
+1. XEM TRƯỚC TRÊN MÁY TÍNH:
+- Mở thư mục: D:\WEB JOSHI\
+- Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt Chrome / Edge.
+- Bạn có thể chỉnh sửa email (`hello@joshi.my` trong `index.html` và `script.js`)
+  hoặc cập nhật thêm dự án, liên kết GitHub/Facebook theo ý muốn.
+
+2. UPLOAD LÊN CLOUDFLARE PAGES (KHUYÊN DÙNG - MIỄN PHÍ, TỐC ĐỘ CAO, CÓ HTTPS):
+- Bước 1: Đăng nhập https://dash.cloudflare.com -> chọn Workers & Pages -> Create -> Pages -> Direct Upload (Upload assets).
+- Bước 2: Đặt tên project (ví dụ: `joshi-my`), kéo thả toàn bộ thư mục `D:\WEB JOSHI` vào -> bấm Deploy site.
+- Bước 3: Vào tab Custom domains của project vừa tạo -> Add custom domain -> nhập `joshi.my` (và `www.joshi.my` nếu muốn).
+- Cloudflare sẽ hiển thị bản ghi DNS cần trỏ (thường là bản ghi CNAME trỏ về `<ten-project>.pages.dev`).
+
+   (Lựa chọn thay thế cực nhanh: https://app.netlify.com/drop -> kéo thả thư mục `D:\WEB JOSHI` -> vào Domain management -> Add custom domain `joshi.my`).
+
+3. TRỎ TÊN MIỀN TRÊN iNET (portal.inet.vn):
+- Trong giao diện iNET OnePortal:
+  1. Bấm vào nút "Bản ghi" ở dòng tên miền `joshi.my` (hoặc menu Tên miền -> Quản lý bản ghi DNS).
+  2. Thêm bản ghi theo hướng dẫn của Cloudflare Pages / Netlify:
+     - Nếu dùng Netlify:
+       * Bản ghi 1: Tên = `@` | Loại = `A` | Giá trị = `75.2.60.5` (IP load balancer của Netlify)
+       * Bản ghi 2: Tên = `www` | Loại = `CNAME` | Giá trị = `<ten-site-cua-ban>.netlify.app`
+     - Nếu dùng Cloudflare DNS (khuyên dùng nếu muốn trỏ root domain `@` bằng CNAME flattening):
+       * Chuyển Nameserver trên iNET sang 2 Nameserver của Cloudflare, sau đó quản lý bản ghi trực tiếp trên Cloudflare Pages (tự động tạo CNAME `@` và cấp chứng chỉ SSL).
+  3. Lưu ý: Trên iNET đang có dịch vụ Email dùng thử `joshi.my` (Ox-1). Nếu bạn có dùng email theo tên miền, hãy giữ nguyên các bản ghi `MX` / `TXT (SPF/DKIM)` của iNET, chỉ thêm/sửa bản ghi `A` hoặc `CNAME` cho web (`@` và `www`).
+
+4. CHỜ CẬP NHẬT DNS:
+- Sau khi lưu bản ghi, chờ khoảng 5 - 30 phút để DNS cập nhật toàn cầu và SSL (HTTPS) tự động kích hoạt.
